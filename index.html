@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himalay</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="Logo">
+            <img width="250" src="./image/Logo.png" alt="">
+        </div>
+
+        <nav class="navigation">
+            <ul class="nav_list">
+                <li class="nav_item">
+                    <a href="#home">HOME</a>
+                </li>
+                <li class="nav_item">
+                    <a href="#about">ABOUT</a>
+                </li>
+                <li class="nav_item">
+                    <a href="#contact">CONTACT</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section id="home" class="home_container">
+            <h1>Welcome to Himalayas Tour</h1>
+            <p>Want to join one of our adventures or plan your next mountain trip contact with us!</p>
+            <button><a href="#contact">Contact With US</a></button>
+        </section>
+
+        <section id="about" class="about_container">
+
+            <h1>About Us </h1>
+            <article class="mountain">
+                <p><i class="fa-solid fa-snowflake">Experience the beauty of snowy peaks, fresh mountain air, and
+                        unforgettable winter adventures.</i></p>
+                <h3><i>Explore the Himalayas with us!</i></h3>
+                <br>
+                <img width="450" src="./image/mountain.png" alt="">
+                <br>
+                <p> About Us Our journey began with a love for mountains and adventure. We have faced difficult paths,
+                </p>
+                <p> reached
+                    amazing heights, and learned the value of courage and teamwork.
+                    Now, we want to share this experience with you.</p>
+
+                <h3><i>Explore the Himalayas and create unforgettable memories with us!</i></h3>
+            </article>
+        </section>
+
+        <section id="contact" class="contact_container">
+
+            <form class="form_container">
+
+
+                <h1>Register</h1>
+
+                <label for="input_name">Username</label>
+                <input class="kebab_case" required type="text" name="user_name" id="input_name" placeholder="Add Your Username please">
+
+                <label for="input_age">Your Age</label>
+                <input class="kebab_case" required min="0" type="number" name="age" id="input_age" placeholder="Add Your Age please">
+
+                <label for="input_email">Your Email</label>
+                <input class="kebab_case" required type="email" name="email" id="input_email" placeholder="Add Your Email please">
+                <br>
+                <button type="submit">Send</button>
+                <button type="reset">Reset</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+</body>
+
+</html>
